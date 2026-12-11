@@ -1,0 +1,6 @@
+scenario,actual_weight_kg,original_dims_cm,repacked_dims_cm,divisor,original_billable_kg,repacked_billable_kg,savings_percent
+"1688 221-Color Fuse Bead Kit + Pegboards",2.1,38x30x26,30x24x17,6000,4.94,2.10,57.5
+"Custom Mechanical Keyboard + 2 Keycap Sets",2.6,44x28x22,38x20x14,5000,5.42,2.60,52.0
+"Etsy Packaging (200 Mailers + 100 Velvet Pouches)",3.4,46x36x28,38x28x18,6000,7.73,3.40,56.0
+"Collectible Anime Figures (2 Retail Boxes Kept)",1.8,42x32x28,36x28x24,6000,6.27,4.03,35.7
+"Small Apparel Haul (Vacuum-Sealed Consolidation)",2.4,45x35x30,36x26x14,6000,7.88,2.40,69.5
